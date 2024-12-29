@@ -5,6 +5,9 @@ get started
 
 important commands:
 
+git help Xcommand name #opens help file in browser
+git branch -h #opens help in git Bash
+
 git status #gives overview of your branch and repository
 
 git merge #merges branches
